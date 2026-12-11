@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+.navbar {
+    height: 70px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.brand-icon {
+    background: #4338ca;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.version {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 55px auto;
+}
+
+.hero {
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #4338ca;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #4338ca;
+}
+
+.hero-description {
+    color: #64748b;
+    max-width: 650px;
+}
+
+.analyzer-card,
+.summary-card,
+.uncertainty-card,
+.limitations-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 25px;
+    margin-bottom: 22px;
+}
+
+.section-heading,
+.input-footer,
+.results-heading,
+.findings-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.section-heading h2,
+.results-heading h2 {
+    font-size: 21px;
+}
+
+.section-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.input-label {
+    color: #64748b;
+    font-size: 10px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 170px;
+    resize: vertical;
+    margin: 22px 0 12px;
+    padding: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #4338ca;
+    box-shadow: 0 0 0 3px #4338ca18;
+}
+
+.input-footer span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+button {
+    background: #4338ca;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3730a3;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#statusMessage {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.results-section {
+    margin-top: 40px;
+}
+
+.results-heading {
+    margin-bottom: 22px;
+}
+
+.status-badge {
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.summary-card h3,
+.uncertainty-card h3,
+.limitations-card h3 {
+    margin-bottom: 10px;
+}
+
+.summary-card p,
+.uncertainty-card p,
+.limitations-card li {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.findings-heading {
+    margin: 28px 0 15px;
+}
+
+.findings-heading span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.finding-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-left: 4px solid #d97706;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.finding-card h3 {
+    margin-bottom: 10px;
+}
+
+.finding-card p {
+    margin-top: 8px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.category {
+    display: inline-block;
+    background: #fff7ed;
+    color: #c2410c;
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.uncertainty-card,
+.limitations-card {
+    margin-top: 20px;
+}
+
+.limitations-card ul {
+    padding-left: 20px;
+}
+
+footer {
+    margin-top: 55px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 35px auto;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .input-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
