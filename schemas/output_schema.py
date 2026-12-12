@@ -159,3 +159,25 @@ class AnalysisError(StrictBaseModel):
         min_length=1,
         description="Human-readable validation error."
     )
+
+
+# --------------------------------------------------
+# 7. AI SERVICE ERROR RESPONSE MODEL
+# --------------------------------------------------
+
+class AnalysisServiceError(StrictBaseModel):
+    """
+    Standardized error response for AI provider failures.
+    """
+
+    status: Literal["error"]
+
+    error_code: Literal[
+        "MODEL_UNAVAILABLE",
+        "MODEL_ERROR"
+    ]
+
+    message: str = Field(
+        min_length=1,
+        description="Safe message describing the AI service failure."
+    )
